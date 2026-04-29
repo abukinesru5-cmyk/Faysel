@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faysel Ahmedel Portfolio</title>
+
+<style>
+/* Reset */
+html, body {
+  width: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+  overflow-x: hidden
+/* Navbar */
+.navbar {
+  background: crimson;
+  padding: 15px;
+  text-align: right;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  color: green ;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  position: relative;
+  transition: 0.3s;
+}
+
+.navbar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 3px;
+  background: red;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color:red;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+.navbar a.active {
+  color: yellow;
+}
+
+/* Home */
+.home {
+  min-height: 100vh;
+  background: url("https://picsum.photos/1600/900") no-repeat center center; 
+  background-size: cover;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.home div {
+  background: rgba(0,0,0,0.5);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.home h1 {
+  font-size: 40px;
+}
+
+.home p {
+  font-size: 20px;
+  animation : amananimation 3s infinite steps(30) alternate;
+}
+
+/* Button */
+button {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: black;
+  color: yellow;
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* About */
+.about {
+  background: green;
+}
+  .about button {
+    background :red;  
+  }
+
+.about img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+/* Services */
+.services {
+  background: pink;
+}
+
+/* Skills */
+.skills {
+  background: blue ;
+  color: white;
+}
+
+.skill {
+  margin: 10px auto;
+  width: 80%;
+  background: red ;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.skill-bar {
+  background: cream;
+  padding: 8px;
+  text-align: right ;
+}
+
+/* Contact */
+.contact {
+  background:purple ;
+  color: white;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  txet_align :left;
+.contact-form, .contact-info {
+  flex: 1;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .home h1 {
+    font-size: 28px;
+  }
+
+  .home p {
+    font-size: 16px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <a href="#home" class="active">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- Home -->
+<section class="home" id="home">
+  <div>
+    <h1>Hello, I am Faysel Ahmedel</h1>
+    <p>&nbsp;I&nbsp;AM&nbsp;GRADE&nbsp;11A&nbsp; Natural &nbsp; science &nbsp;STUDENT👨‍🎓</p>
+
+    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+      Contact 
+    </button>
+  </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+  <h2>About Me</h2>
+  <img src="faysel.jpg" alt="Faysel Ahmedel">
+  <p> I am  Faysel from Addis Ababa, a passionate football player who loves the game and trains hard to improve every day</p>
+  <button>Read More </button>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+  <h2>My Services</h2>
+  <p>Playing in school and local football matches</p>
+  <p>Teamwork and collaboration with teammates</p>
+  <p>Participating in training sessions and practice games
+Supporting team strategy and match preparation
+Motivating and encouraging team members</p>
+</section>
+
+<!-- Skills -->
+<section class="skills" id="skills">
+  <h2>My Skills</h2>
+
+  <div class="skill">
+    <div class="skill-bar" style="width:90%">Dribbling    60%</div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-bar" style="width:85%">passing   70%</div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-bar" style="width:85%"> Team work   90%</div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-bar" style="width:65%"> Ball control 65%</div>
+  </div>
+   <div class="skill">
+    <div class="skill-bar" style="width:65%">  shooting    90%</div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+  <h2>contact </h2>
+  <div class="container"> 
+    <div class="contact-form">
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <input type="text" placeholder="Your Subject">
+      <textarea placeholder="Message"></textarea>
+      <button>Send Message</button> 
+      <button>⤴️</button>
+    </div>
+
+    <div class="contact-info">
+      <p>Please contact me anytime!</p>
+      <p>👤 Faysel Ahmedel</p>
+      <p>📍 Ethiopia</p>
+      <p>📞 <a href="tel:+251991326164" style="color:white;">+251991326164</a></p>
+      <p>📧 <a href="mailto:osmi01698@gmail.com" style="color:white;">osmi01698@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  © 2026 Faysel Ahmedel Portfolio
+</footer>
+
+<!-- Navbar Active on Scroll -->
+<script>
+  /* Read More */
+function toggleReadMore() {
+  const more = document.getElementById("moreText");
+  const btn = document.getElementById("readBtn");
+
+  if (more.style.display === "none") {
+    more.style.display = "inline";
+    btn.innerText = "Read Less";
+  } else {
+    more.style.display = "none";
+    btn.innerText = "Read More";
+  }
+}
+
+/* Show button only when scrolling */
+window.addEventListener("scroll", () => {
+  const btn = document.getElementById("topBtn");
+  btn.style.display = (window.scrollY > 300) ? "block" : "none";
+});
+
+/* Go to home */
+function goTop() {
+  document.getElementById("home")
+    .scrollIntoView({behavior:"smooth"});
+}
+const sections = document.querySelectorAll("section");
+const navLinks = document.querySelectorAll(".navbar a");
+
+window.addEventListener("scroll", () => {
+  let current = "";
+
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 100;
+    if (scrollY >= sectionTop) {
+      current = section.getAttribute("id");
+    }
+  });
+
+  navLinks.forEach(link => {
+    link.classList.remove("active");
+    if (link.getAttribute("href") === "#" + current) {
+      link.classList.add("active");
+    }
+  });
+});
+  
+</script>
+
+</body>
+</html>
